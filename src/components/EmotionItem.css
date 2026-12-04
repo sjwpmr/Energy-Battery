@@ -1,0 +1,36 @@
+.EmotionItem {
+    padding: 20px;
+    text-align: center;
+    background-color: #eee;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.EmotionItem img {
+    width: 80%;
+}
+
+.EmotionItem.item_on_1 {
+    color: white;
+    background-color: #FFF1C7;
+}
+
+.EmotionItem.item_on_2 {
+    color: white;
+    background-color: #FFE6DA;
+}
+
+.EmotionItem.item_on_3 {
+    color: white;
+    background-color: #DDF1FF;
+}
+
+.EmotionItem.item_on_4 {
+    color: white;
+    background-color: #DFF5E8;
+}
+
+.EmotionItem.item_on_5 {
+    color: white;
+    background-color: #FFE4EC;
+}
