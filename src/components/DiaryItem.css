@@ -3,7 +3,7 @@
     align-items: center;
     gap: 15px;
     padding: 15px 0;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--border);
 }
 
 .img-section {
@@ -21,23 +21,23 @@
 }
 
 .img-section.bg-1 {
-    background-color: #FFF1C7;
+    background-color: rgb(100, 201, 100);
 }
 
 .img-section.bg-2 {
-    background-color: #FFE6DA;
+    background-color: rgb(157, 215, 114);
 }
 
 .img-section.bg-3 {
-    background-color: #DDF1FF;
+    background-color: rgb(253, 206, 23);
 }
 
 .img-section.bg-4 {
-    background-color: #DFF5E8;
+    background-color: rgb(253, 132, 70);
 }
 
 .img-section.bg-5 {
-    background-color: #FFE4EC;
+    background-color: rgb(253, 86, 95);
 }
 .info-section{
     flex: 1;

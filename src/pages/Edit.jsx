@@ -5,10 +5,13 @@ import Button from '../components/Button'
 import Editor from '../components/Editor'
 import {  DiaryDispatchContext } from '../App'
 import useDiary from '../hooks/useDiary'
+import useTitle from '../hooks/useTitle'
 const Edit = () => {
   const { onDelete, onUpdate } = useContext(DiaryDispatchContext)
   const { id } = useParams()
   const nav = useNavigate()
+
+   useTitle(`${id}번의 감정일기 보기`)
 
   const curDiaryItem=useDiary(id)
 

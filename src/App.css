@@ -1,0 +1,15 @@
+button, input, textarea, select { color: var(--text); }
+
+html, body {margin: 0;width: 100%;}
+body { background-color: var(--page-bg); } /* ✅ */
+
+#root {
+    background-color: var(--bg); /* ✅ white → */
+    color: var(--text); /* ✅ */
+    max-width: 600px;
+    margin: auto;
+    min-height: 100vh;
+    height: 100%;
+    box-shadow: var(--shadow) 0px 0px 29px 0px; /* ✅ */
+    padding: 20px;
+}

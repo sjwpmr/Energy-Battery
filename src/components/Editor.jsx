@@ -66,7 +66,7 @@ const Editor = ({initData,onSubmit}) => {
       ))}
       </section>
       <section className="content-section">
-        <h4>오늘의 가계부</h4>
+        <h4>오늘의 일기</h4>
         <textarea name='content'
         value={input.content}
         onChange={onChangeInput}

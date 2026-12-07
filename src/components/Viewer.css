@@ -20,28 +20,28 @@
 }
 
 .emotion-img-wrapper.img-1 {
-    background-color: #FFF1C7;
+    background-color: rgb(100, 201, 100);
 }
 
 .emotion-img-wrapper.img-2 {
-    background-color: #FFE6DA;
+    background-color: rgb(157, 215, 114);
 }
 
 .emotion-img-wrapper.img-3 {
-    background-color: #DDF1FF;
+    background-color: rgb(253, 206, 23);
 }
 
 .emotion-img-wrapper.img-4 {
-    background-color: #DFF5E8;
+    background-color: rgb(253, 132, 70);
 }
 
 .emotion-img-wrapper.img-5 {
-    background-color: #FFE4EC;
+    background-color: rgb(253, 86, 95);
 }
 
 
 .content-wrapper {
-    background-color: #e3e3e3;
+    background-color: var(--soft-bg);
     padding: 20px;
     font-size: 20px;
     min-height: 100px;
