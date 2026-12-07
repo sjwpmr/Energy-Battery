@@ -1,0 +1,35 @@
+.DiaryList .menu-bar{
+    display: flex;
+    margin: 20px 0;
+    gap: 10px;
+}
+.DiaryList .menu-bar select{
+    cursor: pointer;
+    border: none;
+    background-color: var(--soft);
+    color: var(--primary-dark);
+    padding: 10px 20px;
+    border-radius: 14px;
+    font-size: 18px;
+}
+.DiaryList .menu-bar button{
+    flex: 1;
+}
+.DiaryList .empty {
+    text-align: center;
+    padding: 40px 0;
+    font-size: 22px;
+    color: var(--muted);
+}
+.DiaryList .day-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin: 18px 4px 8px;
+    font-size: 22px;
+    color: var(--primary-dark);
+}
+.DiaryList .day-total {
+    font-size: 18px;
+    color: var(--muted);
+}

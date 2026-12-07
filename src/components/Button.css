@@ -1,0 +1,25 @@
+.Button {
+    background-color: var(--sub-bg);
+    color: var(--primary-dark);
+    cursor: pointer;
+    border: none;
+    padding:10px 20px;
+    font-size: 18px;
+    white-space: nowrap;
+    border-radius: 14px;
+    transition: transform 0.1s, opacity 0.2s;
+}
+.Button:hover {
+    opacity: 0.85;
+}
+.Button:active {
+    transform: scale(0.96);
+}
+.Button.POSITIVE {
+    background-color: var(--primary);
+    color: var(--on-primary);
+}
+.Button.NEGATIVE {
+    color: #fff;
+    background-color: #FF9DB5;
+}

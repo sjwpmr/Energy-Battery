@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
+
+body * {
+    font-family: 'Nanum Pen Script', cursive;
+}
+:root {
+    --page-bg: #F3EEFF;
+    --page-bg-end: #FFF1F6;
+    --bg: #ffffff;
+    --text: #4B3A6B;
+    --sub-bg: #F1EAFF;
+    --soft-bg: #FCFAFF;
+    --border: #EDE6FA;
+    --shadow: rgba(155, 126, 217, 0.18);
+
+    --primary: #9B7ED9;
+    --primary-dark: #7C5CC4;
+    --on-primary: #ffffff;
+    --muted: #9A8CB5;
+    --soft: #F6F1FF;
+    --income: #4FA3E0;
+    --expense: #F2799A;
+}
+
+:root.dark {
+    --page-bg: #14101F;
+    --page-bg-end: #1B1426;
+    --bg: #1F1A2E;
+    --text: #EDE6FF;
+    --sub-bg: #2D2644;
+    --soft-bg: #272038;
+    --border: #3A3152;
+    --shadow: rgba(0, 0, 0, 0.6);
+
+    --primary: #B79CF0;
+    --primary-dark: #C9B5FA;
+    --on-primary: #1F1A2E;
+    --muted: #A99BC9;
+    --soft: #2D2644;
+    --income: #6DB8EE;
+    --expense: #FF8FAE;
+    color-scheme: dark;
+}
+
+button, input, textarea, select {
+    color: var(--text);
+}
+html,
+body {
+    margin: 0;
+    width: 100%
+}
+body {
+    background: linear-gradient(180deg, var(--page-bg) 0%, var(--page-bg-end) 100%);
+    background-attachment: fixed;
+    color: var(--text);
+}
+
+#root {
+    background-color: var(--bg);
+    color: var(--text);
+    max-width: 600px;
+    margin: 24px auto;
+    min-height: calc(100vh - 48px);
+    height: 100%;
+    box-sizing: border-box;
+    border-radius: 28px;
+    box-shadow: 0 10px 40px var(--shadow);
+    padding: 24px 20px;
+}
+@media (max-width: 640px) {
+    #root {
+        margin: 0;
+        min-height: 100vh;
+        border-radius: 0;
+    }
+}

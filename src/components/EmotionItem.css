@@ -1,0 +1,44 @@
+.EmotionItem {
+    flex: 1;
+    padding: 12px 6px;
+    text-align: center;
+    background-color: var(--soft);
+    color: var(--muted);
+    border: 2px solid transparent;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.EmotionItem img {
+    width: 80%;
+}
+
+.EmotionItem.item_on_1 {
+    color: #4B3A6B;
+    border-color: var(--primary);
+    background-color: #FFF1C7;
+}
+
+.EmotionItem.item_on_2 {
+    color: #4B3A6B;
+    border-color: var(--primary);
+    background-color: #FFE6DA;
+}
+
+.EmotionItem.item_on_3 {
+    color: #4B3A6B;
+    border-color: var(--primary);
+    background-color: #DDF1FF;
+}
+
+.EmotionItem.item_on_4 {
+    color: #4B3A6B;
+    border-color: var(--primary);
+    background-color: #DFF5E8;
+}
+
+.EmotionItem.item_on_5 {
+    color: #4B3A6B;
+    border-color: var(--primary);
+    background-color: #FFE4EC;
+}

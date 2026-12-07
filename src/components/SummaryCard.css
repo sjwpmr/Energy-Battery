@@ -1,0 +1,94 @@
+.SummaryCard {
+    background: linear-gradient(135deg, var(--page-bg) 0%, var(--page-bg-end) 100%);
+    border-radius: 24px;
+    padding: 18px;
+    margin-top: 4px;
+}
+.SummaryCard .summary-numbers {
+    display: flex;
+    gap: 8px;
+}
+.SummaryCard .summary-box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--bg);
+    border-radius: 16px;
+    padding: 10px 4px;
+}
+.SummaryCard .label {
+    font-size: 18px;
+    color: var(--muted);
+}
+.SummaryCard .value {
+    font-size: 24px;
+    font-weight: bold;
+}
+.SummaryCard .value.income {
+    color: var(--income);
+}
+.SummaryCard .value.expense {
+    color: var(--expense);
+}
+.SummaryCard .breakdown {
+    margin-top: 14px;
+}
+.SummaryCard .breakdown-bar {
+    display: flex;
+    height: 14px;
+    border-radius: 999px;
+    overflow: hidden;
+    background-color: var(--bg);
+}
+.SummaryCard .breakdown-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-top: 8px;
+    font-size: 17px;
+}
+.SummaryCard .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.SummaryCard .legend-item i {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.SummaryCard .budget {
+    margin-top: 14px;
+}
+.SummaryCard .budget-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+}
+.SummaryCard .budget-head button {
+    border: none;
+    background: none;
+    color: var(--primary-dark);
+    font-size: 17px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.SummaryCard .budget-bar {
+    height: 12px;
+    margin-top: 6px;
+    border-radius: 999px;
+    background-color: var(--bg);
+    overflow: hidden;
+}
+.SummaryCard .budget-fill {
+    height: 100%;
+    border-radius: 999px;
+    background-color: var(--primary);
+    transition: width 0.3s;
+}
+.SummaryCard .budget-fill.warn {
+    background-color: #FF9DB5;
+}

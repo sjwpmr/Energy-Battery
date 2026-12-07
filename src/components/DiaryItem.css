@@ -1,0 +1,82 @@
+.DiaryItem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px;
+    margin-bottom: 10px;
+    background-color: var(--soft-bg);
+    border-radius: 20px;
+}
+
+.img-section {
+    min-width: 84px;
+    height: 84px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.img-section img {
+    width: 70%;
+}
+.img-section .income-icon {
+    font-size: 38px;
+}
+.img-section.bg-0 {
+    background-color: #E4F5C8;
+}
+
+.img-section.bg-1 {
+    background-color: #FFF1C7;
+}
+
+.img-section.bg-2 {
+    background-color: #FFE6DA;
+}
+
+.img-section.bg-3 {
+    background-color: #DDF1FF;
+}
+
+.img-section.bg-4 {
+    background-color: #DFF5E8;
+}
+
+.img-section.bg-5 {
+    background-color: #FFE4EC;
+}
+.info-section{
+    flex: 1;
+    cursor: pointer;
+}
+.info-section .content{
+    font-size: 24px;
+    font-weight: bold;
+    word-break: break-all;
+}
+.info-section .created-date{
+    font-size: 18px;
+    color: var(--muted);
+}
+.DiaryItem .button-section {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+}
+.DiaryItem .amount {
+    font-size: 24px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+.DiaryItem .amount.income {
+    color: var(--income);
+}
+.DiaryItem .amount.expense {
+    color: var(--expense);
+}
+.DiaryItem .button-section .Button {
+    padding: 4px 12px;
+    font-size: 16px;
+}

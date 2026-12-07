@@ -1,0 +1,9 @@
+.ThemeToggle {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 4px;
+}
+.ThemeToggle .Button {
+    padding: 4px 12px;
+    font-size: 16px;
+}

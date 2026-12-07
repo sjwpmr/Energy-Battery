@@ -1,0 +1,70 @@
+.Viewer>section {
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+
+.Viewer>section h4 {
+    font-size: 22px;
+    padding: 10px 0
+}
+
+.emotion-img-wrapper {
+    width: 250px;
+    height: 250px;
+    margin: auto;
+    align-content: center;
+    color: #4B3A6B;
+    border-radius: 24px;
+    font-size: 25px;
+}
+.emotion-img-wrapper img {
+    width: 60%;
+}
+.emotion-img-wrapper .income-icon {
+    font-size: 80px;
+}
+.emotion-img-wrapper.img-0 {
+    background-color: #E4F5C8;
+}
+
+.emotion-img-wrapper.img-1 {
+    background-color: #FFF1C7;
+}
+
+.emotion-img-wrapper.img-2 {
+    background-color: #FFE6DA;
+}
+
+.emotion-img-wrapper.img-3 {
+    background-color: #DDF1FF;
+}
+
+.emotion-img-wrapper.img-4 {
+    background-color: #DFF5E8;
+}
+
+.emotion-img-wrapper.img-5 {
+    background-color: #FFE4EC;
+}
+
+
+.content-wrapper {
+    background-color: var(--soft);
+    padding: 20px;
+    font-size: 20px;
+    min-height: 100px;
+    text-align: left;
+    border-radius: 20px;
+
+}
+.Viewer .amount-wrapper {
+    font-size: 40px;
+    font-weight: bold;
+}
+.Viewer .amount-wrapper.income {
+    color: var(--income);
+}
+.Viewer .amount-wrapper.expense {
+    color: var(--expense);
+}

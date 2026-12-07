@@ -1,0 +1,33 @@
+.CategoryFilter {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+.CategoryFilter .chip {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+    padding: 6px 14px;
+    font-size: 18px;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-color: var(--soft);
+    color: var(--muted);
+    cursor: pointer;
+    white-space: nowrap;
+}
+.CategoryFilter .chip img {
+    width: 22px;
+    height: 22px;
+}
+.CategoryFilter .chip.active {
+    color: #4B3A6B;
+    border-color: var(--primary);
+}
+.CategoryFilter .chip.all.active {
+    background-color: var(--primary);
+    color: var(--on-primary);
+}
